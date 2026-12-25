@@ -1,3 +1,36 @@
 /* Галерея и дополнительные карточки */
-.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.gallery-item{height:390px;position:relative;padding:0;border:0;border-radius:var(--radius);overflow:hidden;background:var(--card);cursor:pointer;color:#fff}.gallery-item img{width:100%;height:100%;object-fit:cover;transition:.65s transform}.gallery-item::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(25,18,16,.7))}.gallery-item span{position:absolute;z-index:2;left:20px;bottom:18px;text-align:left;font-size:14px}.gallery-item:hover img{transform:scale(1.055)}
-.lightbox{position:fixed;z-index:120;inset:0;background:rgba(25,18,16,.92);display:grid;place-items:center;opacity:0;visibility:hidden;transition:.35s}.lightbox.open{opacity:1;visibility:visible}.lightbox>img{max-width:min(82vw,1100px);max-height:78vh;border-radius:18px;object-fit:contain}.lightbox__close,.lightbox__nav{position:absolute;border:1px solid rgba(255,255,255,.25);border-radius:50%;background:rgba(255,255,255,.1);color:#fff;cursor:pointer}.lightbox__close{top:24px;right:24px;width:46px;height:46px;font-size:28px}.lightbox__nav{top:50%;width:48px;height:48px}.lightbox__prev{left:24px}.lightbox__next{right:24px}.lightbox p{position:absolute;bottom:18px;margin:0;color:#fff;font-size:13px}@media(max-width:900px){.gallery-grid{grid-template-columns:1fr 1fr}.gallery-item{height:330px}}@media(max-width:600px){.gallery-grid{grid-template-columns:1fr}.gallery-item{height:390px}.lightbox>img{max-width:calc(100vw - 28px);max-height:72vh}.lightbox__nav{top:auto;bottom:60px}.lightbox__prev{left:calc(50% - 58px)}.lightbox__next{right:calc(50% - 58px)}}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.gallery-item{height:390px;position:relative;padding:0;border:0;border-radius:var(--radius);overflow:hidden;background:var(--card);cursor:pointer;color:#fff}.gallery-item img{width:100%;height:100%;object-fit:cover;transition:.6s transform}.gallery-item::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(25,18,16,.7))}.gallery-item span{position:absolute;z-index:2;left:20px;bottom:18px;text-align:left;font-size:14px}.gallery-item:hover img{transform:scale(1.055)}
+.lightbox{position:fixed;z-index:120;inset:0;background:rgba(25,18,16,.92);display:grid;place-items:center;opacity:0;visibility:hidden;transition:.35s}.lightbox.open{opacity:1;visibility:visible}.lightbox>img{max-width:min(82vw,1100px);max-height:78vh;border-radius:18px;object-fit:contain}.lightbox__close,.lightbox__nav{position:absolute;border:1px solid rgba(255,255,255,.25);border-radius:50%;background:rgba(255,255,255,.1);color:#fff;cursor:pointer}.lightbox__close{top:24px;right:24px;width:46px;height:46px;font-size:28px}.lightbox__nav{top:50%;width:48px;height:48px}.lightbox__prev{left:24px}.lightbox__next{right:24px}.lightbox p{position:absolute;bottom:18px;margin:0;color:#fff;font-size:13px}
+@media(max-width:900px){.gallery-grid{grid-template-columns:1fr 1fr}.gallery-item{height:330px}}
+@media(max-width:600px){.gallery-grid{grid-template-columns:1fr}.gallery-item{height:390px}.lightbox>img{max-width:calc(100vw - 28px);max-height:72vh}.lightbox__nav{top:auto;bottom:60px}.lightbox__prev{left:calc(50% - 58px)}.lightbox__next{right:calc(50% - 58px)}}
+
+/* Восстановленные общие стили внутренних страниц */
+.page-hero{padding:150px 0 72px;background:var(--secondary)}
+.page-hero h1{margin:0;font-family:"Cormorant Garamond",serif;font-size:clamp(52px,8vw,92px);line-height:.95;font-weight:500;letter-spacing:-3px}
+.page-hero p:not(.eyebrow){max-width:680px;color:var(--muted);line-height:1.75}
+.toolbar{display:flex;flex-direction:column;gap:18px;margin-bottom:30px}
+.filters{display:flex;flex-wrap:wrap;gap:9px}
+.filter-button{padding:10px 17px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--text);cursor:pointer;transition:.25s}
+.filter-button:hover,.filter-button.active{background:var(--text);color:var(--bg)}
+.search-input{width:min(100%,420px);min-height:48px;padding:0 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--text)}
+.demo-note{padding:15px 18px;border-left:2px solid var(--accent);background:var(--secondary);color:var(--muted);font-size:13px;line-height:1.7}
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{min-width:0;overflow:hidden;border-radius:var(--radius);background:var(--card);box-shadow:0 0 0 1px var(--line);transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card__image{height:320px;overflow:hidden;background:var(--secondary)}
+.card__image img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .card__image img{transform:scale(1.04)}
+.card__body{padding:23px}
+.card__body h2,.card__body h3{margin:0 0 8px;font:500 30px/1.1 "Cormorant Garamond",serif}
+.card__body p{color:var(--muted);line-height:1.65}
+.more-menu{position:fixed;z-index:70;right:max(16px,calc((100vw - 1180px)/2));bottom:88px;display:flex;flex-direction:column;min-width:190px;padding:8px;border:1px solid var(--line);border-radius:18px;background:var(--card);box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(8px);transition:.2s}
+.more-menu.open{opacity:1;visibility:visible;transform:none}
+.more-menu a{padding:12px;border-radius:10px;color:var(--text);font-size:14px}
+.more-menu a:hover{background:var(--secondary)}
+.booking-form{display:grid;gap:16px;max-width:700px;padding:28px;border-radius:var(--radius);background:var(--card);box-shadow:0 0 0 1px var(--line)}
+.booking-form label{display:grid;gap:7px;font-size:14px;font-weight:600}
+.booking-form input,.booking-form select,.booking-form textarea{width:100%;min-height:48px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--text)}
+.booking-form textarea{min-height:110px;resize:vertical}
+.form-status{min-height:1.5em;color:var(--accent);font-size:14px}
+@media(max-width:900px){.card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card__image{height:280px}}
+@media(max-width:600px){.page-hero{padding:120px 0 52px}.page-hero h1{letter-spacing:-2px}.card-grid{grid-template-columns:1fr}.card__image{height:300px}.booking-form{padding:20px}.more-menu{right:16px;bottom:88px}}
