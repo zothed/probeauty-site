@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F5EEE7">
+  <meta name="description" content="Про.Бьюти — современный салон красоты. Маникюр, макияж, стрижки и окрашивание.">
+  <title>Про.Бьюти — Красота в твоём ритме</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('probeauty-theme')||'light'}catch(e){document.documentElement.dataset.theme='light'};</script>
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__content"><b>Про.Бьюти</b><span></span></div>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html" aria-label="Про.Бьюти — главная"><span>Про.</span>Бьюти</a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a class="nav__link active" href="index.html">Главная</a>
+        <a class="nav__link" href="services.html">Услуги</a>
+        <a class="nav__link" href="about.html">О салоне</a>
+        <a class="nav__link" href="masters.html">Мастера</a>
+        <a class="nav__link" href="contacts.html">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <button class="theme-toggle" type="button" aria-label="Переключить тему"><span class="theme-toggle__icon">☼</span></button>
+        <a class="button button--small" href="booking.html">Записаться</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow reveal">Салон красоты · премиум уход</p>
+          <h1><span>Красота</span><span>в твоём ритме</span></h1>
+          <p class="hero__subtitle reveal">Профессиональный уход и бережная забота о себе — в пространстве, которое вдохновляет быть собой.</p>
+          <div class="hero__buttons reveal">
+            <a class="button" href="booking.html">Записаться на услугу <span>↗</span></a>
+            <a class="text-link" href="services.html">Смотреть услуги <span>→</span></a>
+          </div>
+          <dl class="hero__stats reveal">
+            <div><dt>—</dt><dd>лет опыта</dd></div>
+            <div><dt>—</dt><dd>мастеров</dd></div>
+            <div><dt>4.9</dt><dd>средняя оценка</dd></div>
+          </dl>
+        </div>
+        <div class="hero__visual reveal">
+          <div class="hero__arch">
+            <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1200&q=85" alt="Профессиональный уход за волосами">
+          </div>
+          <div class="hero__note"><span>Beauty</span><small>ритуалы заботы</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">Услуги</p><h2>Популярное в салоне</h2></div>
+          <a class="text-link" href="services.html">Все услуги <span>→</span></a>
+        </div>
+        <div class="services-grid" id="popular-services"></div>
+      </div>
+    </section>
+
+    <section class="section section--tinted">
+      <div class="container benefits">
+        <div class="benefits__intro reveal"><p class="eyebrow">Почему выбирают нас</p><h2>Забота в каждой детали</h2></div>
+        <div class="benefits__grid">
+          <article class="benefit reveal"><span>01</span><h3>Индивидуальный подход</h3><p>Подбираем технику и формат ухода под ваши особенности.</p></article>
+          <article class="benefit reveal"><span>02</span><h3>Опытные мастера</h3><p>Специалисты регулярно развиваются и следят за трендами.</p></article>
+          <article class="benefit reveal"><span>03</span><h3>Атмосфера спокойствия</h3><p>Тёплое пространство для перезагрузки и наслаждения процессом.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section-heading reveal"><div><p class="eyebrow">Портфолио</p><h2>Работы мастеров</h2></div><a class="text-link" href="portfolio.html">Смотреть галерею <span>→</span></a></div>
+        <div class="portfolio-grid">
+          <a class="portfolio-card portfolio-card--tall reveal" href="portfolio.html"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=85" alt="Маникюр"><span>Маникюр</span></a>
+          <a class="portfolio-card reveal" href="portfolio.html"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=85" alt="Макияж"><span>Макияж</span></a>
+          <a class="portfolio-card reveal" href="portfolio.html"><img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=900&q=85" alt="Beauty образ"><span>Образы</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container cta-card reveal">
+        <p class="eyebrow">Онлайн-запись</p>
+        <h2>Время быть собой</h2>
+        <p>Выберите услугу, мастера и удобное время.</p>
+        <a class="button button--light" href="booking.html">Забронировать время <span>→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div><a class="logo logo--footer" href="index.html"><span>Про.</span>Бьюти</a><p>Пространство для красоты и заботы о себе.</p></div>
+      <div><b>Разделы</b><a href="services.html">Услуги</a><a href="masters.html">Мастера</a><a href="portfolio.html">Портфолио</a></div>
+      <div><b>Контакты</b><a href="tel:+00000000000">Телефон для уточнения</a><span>Адрес временно не указан</span></div>
+    </div>
+  </footer>
+
+  <nav class="mobile-nav" aria-label="Мобильная навигация">
+    <a class="active" href="index.html"><i>⌂</i><span>Главная</span></a>
+    <a href="services.html"><i>✦</i><span>Услуги</span></a>
+    <a class="mobile-nav__book" href="booking.html"><i>＋</i><span>Запись</span></a>
+    <a href="masters.html"><i>♙</i><span>Мастера</span></a>
+    <a href="#" id="more-link"><i>•••</i><span>Ещё</span></a>
+  </nav>
+  <button class="to-top" type="button" aria-label="Наверх">↑</button>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
