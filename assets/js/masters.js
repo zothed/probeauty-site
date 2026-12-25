@@ -1,4 +1,11 @@
 const data=window.ProBeautyData||{};
-const masters=data.masters||[];
+const masters=Array.isArray(data.masters)?data.masters:[];
 const grid=document.querySelector('#masters-grid');
-if(grid){grid.innerHTML=masters.map((master,index)=>`<article class="card reveal visible" style="transition-delay:${index*90}ms"><div class="card__image"><img src="${master.image}" alt="Демонстрационный профиль мастера" loading="lazy"></div><div class="card__body"><p class="eyebrow">${master.specialty}</p><h3>${master.name}</h3><p>${master.description}</p><p><b>Опыт:</b> ${master.experience}</p><div class="card__actions"><a class="button button--small" href="booking.html?master=${encodeURIComponent(master.id)}">Записаться</a><a class="secondary-button" href="portfolio.html">Портфолио мастера</a></div></div></article>`).join('')}
+if(grid){
+ if(!masters.length){grid.innerHTML='<p class="demo-note">Информация о мастерах скоро появится.</p>';grid.setAttribute('aria-live','polite')}
+ else grid.innerHTML=masters.map((master,index)=>{
+  const image=master.image||'';
+  const name=master.name||'Имя мастера не указано';
+  return `<article class="master-card card"><div class="master-card__image">${image?`<img src="${image}" alt="${name}" loading="lazy">`:'<div class="master-card__placeholder" aria-label="Фотография не добавлена">Фото мастера</div>'}</div><div class="card__body"><p class="eyebrow">${master.specialty||'Специализация уточняется'}</p><h2>${name}</h2><p>${master.description||'Описание профиля будет добавлено.'}</p><p class="master-card__experience">${master.experience||'Опыт не указан'}</p><a class="text-link" href="booking.html?master=${encodeURIComponent(master.id||'')}">Записаться к мастеру <span>→</span></a></div></article>`;
+ }).join('');
+}
